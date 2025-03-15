@@ -115,15 +115,15 @@ in all Ihren OpenSim-Instanzen.
 
 Fügen Sie allen OpenSim.ini-Dateien die folgenden Zeilen hinzu:
 
-  [Suchen]
-  Module = "OpenSimSearch"; //Diese Zeile ist optional und zeigt den Standard.
-  ;//////////////////////////////////////////////////////////////////////
-  ;// Die Such-URL ist wichtig. Sie muss korrekt sein, sonst funktioniert die Suche nicht. //
-  ;// //
-  ;// Ändern Sie die URL, sodass sie auf die Datei query.php auf Ihrem eigenen Webserver verweist //
-  SearchURL = " http://192.168.0.1/query.php "
-  ;// //
-  ;//////////////////////////////////////////////////////////////////////
+      [Suchen]
+      Module = "OpenSimSearch"; //Diese Zeile ist optional und zeigt den Standard.
+      ;//////////////////////////////////////////////////////////////////////
+      ;// Die Such-URL ist wichtig. Sie muss korrekt sein, sonst funktioniert die Suche nicht. //
+      ;// //
+      ;// Ändern Sie die URL, sodass sie auf die Datei query.php auf Ihrem eigenen Webserver verweist //
+      SearchURL = " http://192.168.0.1/query.php "
+      ;// //
+      ;//////////////////////////////////////////////////////////////////////
 
 HINWEIS: Sie müssen die obigen Zeilen nicht einrücken, wenn Sie sie zu Ihrem eigenen hinzufügen
 OpenSim.ini Dateien. Die Zeilen wurden eingerückt, um sie vom Rest der
